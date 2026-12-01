@@ -32,7 +32,7 @@ set); the image sources in `config/sources.env`.
 
 | Image | Source | Branch | Commit |
 |---|---|---|---|
-| `vaas-testnet/atomone` | AtomOne wired as the VAAS provider | `vaas-pre-mvp` (giunatale/atomone) | 5b177839 |
+| `vaas-testnet/atomone` | AtomOne wired as the VAAS provider | `vaas-pre-mvp` (giunatale/atomone) | 6bff1f4a |
 | `vaas-testnet/vaas-consumer` | VAAS with every open pull request merged | `pre-mvp` (giunatale/vaas) | e46f6226 |
 | `vaas-testnet/gnoshard` | gnoshard (x/gnovm from ignite/gnovm `main`) | `main` (giunatale/gnoshard) | c24a9f3e |
 | `vaas-testnet/ts-relayer` | ibc-v2-ts-relayer | `main` (allinbits/ibc-v2-ts-relayer) | a49e8141 |
