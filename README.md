@@ -32,9 +32,9 @@ set); the image sources in `config/sources.env`.
 
 | Image | Source | Branch | Commit |
 |---|---|---|---|
-| `vaas-testnet/atomone` | AtomOne wired as the VAAS provider | `vaas-pre-mvp` (giunatale/atomone) | 6bff1f4a |
-| `vaas-testnet/vaas-consumer` | VAAS with every open pull request merged | `pre-mvp` (giunatale/vaas) | 08c22ead |
-| `vaas-testnet/gnoshard` | gnoshard (x/gnovm from ignite/gnovm `main`) | `main` (giunatale/gnoshard) | 05be6976 |
+| `vaas-testnet/atomone` | AtomOne wired as the VAAS provider | `vaas-pre-mvp` (giunatale/atomone) | 3463fdc9 |
+| `vaas-testnet/vaas-consumer` | VAAS with every open pull request merged | `pre-mvp` (giunatale/vaas) | 9567fa43 |
+| `vaas-testnet/gnoshard` | gnoshard (x/gnovm from ignite/gnovm `main`) | `main` (giunatale/gnoshard) | fdaf0590 |
 | `vaas-testnet/ts-relayer` | ibc-v2-ts-relayer | `main` (allinbits/ibc-v2-ts-relayer) | a49e8141 |
 
 `make sources-bump` moves every pinned commit to the head of its branch;
